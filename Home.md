@@ -3,6 +3,7 @@
 |Branch Name|Source Commit Hash|
 |-----------|------------------|
 |ja-1_0/concepts|aac8bebbf937300bbcd5f78ff50a587818f206b9|
+|ja-1_0/tutorials|aac8bebbf937300bbcd5f78ff50a587818f206b9|
 
 # Utility scripts
 
