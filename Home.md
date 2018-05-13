@@ -14,3 +14,7 @@ find . -type f | awk '{ print "- [ ] " substr($0, 3)}'
 ```sh
 git diff --name-status remotes/origin/master
 ```
+
+# Branch Graph
+
+![](https://user-images.githubusercontent.com/747840/39963362-2afef4fc-56a4-11e8-800d-22c80cd074de.PNG)
