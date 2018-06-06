@@ -22,6 +22,11 @@ find . -type f | awk '{ print "- [ ] " substr($0, 3)}'
 git diff --name-status remotes/origin/master
 ```
 
+## List added files to master (on ja/1_0)
+```sh
+git diff origin/master --diff-filter=D --name-status
+```
+
 # Branch Graph
 
 ![](https://user-images.githubusercontent.com/747840/39963362-2afef4fc-56a4-11e8-800d-22c80cd074de.PNG)
